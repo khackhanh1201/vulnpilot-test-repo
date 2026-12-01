@@ -1,0 +1,12 @@
+# CANH BAO: Cac phien ban duoi day CO CHU DICH cu va dinh CVE.
+# Repo nay chi dung de test cong cu quet lo hong (VulnPilot, Dependabot, pip-audit, Trivy...).
+# KHONG cai dat cac goi nay vao moi truong that.
+
+Django==2.2.0
+requests==2.19.1
+urllib3==1.22
+PyYAML==5.3
+Jinja2==2.10
+Werkzeug==0.15.2
+Flask==1.0.2
+Pillow==6.2.0
